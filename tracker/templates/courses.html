@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2>My Courses</h2>
+</div>
+
+<div class="row">
+    {% for course in courses %}
+     <div class="col">
+        <div class="card">
+            <div class="card-body">
+                <span class="badge bg-primary mb-2">{{ course.code }}</span>
+                <h5 class="card-title">{{ course.name }}</h5>
+                <p class="card-text">{{ course.instructor }}</p>
+                <a href="{% url 'assignments' %}" class="btn btn-primary">View Assignments</a>
+            </div>
+        </div>
+     </div>
+    {% endfor %}
+</div>
+{% endblock %}

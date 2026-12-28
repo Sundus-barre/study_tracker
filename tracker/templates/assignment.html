@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2>My Assignments</h2>
+</div>
+
+<div class="table-responsive">
+  <table class="table table-hover align-middle">
+    <thead class="table-light">
+      <tr>
+        <th scope="col">Title</th>
+        <th scope="col">Course</th>
+        <th scope="col">Due Date</th>
+        <th scope="col">Priority</th>
+        <th scope="col">Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for assignment in assignments %}
+      <tr>
+        <th scope="row">{{ assignment.title }}</th>
+        <td>{{ assignment.course }}</td>
+        <td>{{ assignment.due_date }}</td>
+        <td>
+          {% if assignment.priority == 'high' %}
+            <span class="badge bg-danger text-capitalize">{{ assignment.priority }}</span>
+          {% elif assignment.priority == 'medium' %}
+            <span class="badge bg-warning text-dark text-capitalize">{{ assignment.priority }}</span>
+          {% else %}
+            <span class="badge bg-secondary text-capitalize">{{ assignment.priority }}</span>
+          {% endif %}
+        </td>
+        <td>
+          {% if assignment.is_completed %}
+            <span class="badge bg-success">Completed</span>
+          {% else %}
+            <span class="badge bg-outline-secondary text-dark border">Pending</span>
+          {% endif %}
+        </td>
+      </tr>
+      {% empty %}
+      <tr>
+        <td colspan="5" class="text-center text-muted py-4">No assignments found.</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+
