@@ -7,13 +7,13 @@ A responsive web application built with Django and Bootstrap 5 that helps studen
 
 View the deployed application at: https://sundus.pythonanywhere.com/
 
-#Features
 
--Dashboard showing total courses, pending assignments and completed tasks
+##Key Features
 
--Upcoming deadlines with course, due date and priority
+-• Dashboard: Showing total courses, pending assignments, and completed tasks.
+-• Upcoming Deadlines: Displays upcoming tasks with course, due date, and priority.
+-• Dedicated Views: Separate pages for courses and assignments.
 
--Separate pages for courses and assignments
 
 #Tech Stack
 
