@@ -5,7 +5,7 @@ A responsive web application built with Django and Bootstrap 5 that helps studen
 
 Live Demo
 
-View the deployed application at: [sundus.pythonanywhere.com]
+View the deployed application at: https://sundus.pythonanywhere.com/
 
 Key Features
 
