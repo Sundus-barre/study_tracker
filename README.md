@@ -3,6 +3,7 @@
 
 A responsive web application built with Django and Bootstrap 5 that helps students organize enrolled courses, track upcoming assignment deadlines, and monitor task completion progress.
 
+
 ##Live Demo
 
 View the deployed application at: https://sundus.pythonanywhere.com/
