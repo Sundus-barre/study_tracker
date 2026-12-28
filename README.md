@@ -10,9 +10,9 @@ View the deployed application at: https://sundus.pythonanywhere.com/
 
 ##Key Features
 
--• Dashboard: Showing total courses, pending assignments, and completed tasks.
--• Upcoming Deadlines: Displays upcoming tasks with course, due date, and priority.
--• Dedicated Views: Separate pages for courses and assignments.
+- Dashboard: Showing total courses, pending assignments, and completed tasks.
+- Upcoming Deadlines: Displays upcoming tasks with course, due date, and priority.
+- Dedicated Views: Separate pages for courses and assignments.
 
 
 #Tech Stack
