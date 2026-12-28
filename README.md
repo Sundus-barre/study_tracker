@@ -7,12 +7,10 @@ Live Demo
 
 View the deployed application at: https://sundus.pythonanywhere.com/
 
-Key Features
-
-• Study Dashboard: Displays real-time summary cards for total courses, pending assignments, and completed tasks alongside a sorted list of upcoming deadlines.
-• Course Directory: Organizes enrolled subjects with course codes, full titles, and instructor details.
-• Assignment Tracker: Lists all assignments with color-coded Bootstrap priority badges (High, Medium, Low) and completion status indicators.
-• Admin Backend: Full CRUD management for courses and assignments through Django Admin.
+Features
+-Dashboard showing total courses, pending assignments and completed tasks
+-Upcoming deadlines with course, due date and priority
+-Separate pages for courses and assignments
 
 Tech Stack
 
