@@ -10,7 +10,9 @@ View the deployed application at: https://sundus.pythonanywhere.com/
 Features
 
 -Dashboard showing total courses, pending assignments and completed tasks
+
 -Upcoming deadlines with course, due date and priority
+
 -Separate pages for courses and assignments
 
 Tech Stack
