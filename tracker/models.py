@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils import timezone
 
 class Course(models.Model):
     code = models.CharField(max_length=15)
@@ -7,15 +8,20 @@ class Course(models.Model):
     credits = models.IntegerField(default=3)
 
     def __str__(self):
-        return self.name 
+        return f"{self.code} - {self.name}"
 
 class Assignment(models.Model):
     title = models.CharField(max_length=250)
     description = models.TextField(blank=True)
     due_date = models.DateField()
     priority = models.CharField(max_length=20,default="medium")
-    is_completed = models.BooleanField(default=True)
+    is_completed = models.BooleanField(default=False)
     course = models.ForeignKey(Course, on_delete=models.CASCADE)
 
+
+    @property
+    def is_overdue(self):
+        return not self.is_completed and self.due_date < timezone.localdate()
+    
     def __str__(self):
         return self.title

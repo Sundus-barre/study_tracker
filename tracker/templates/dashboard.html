@@ -48,7 +48,11 @@
       <tr>
         <th scope="row">{{ assignment.title }}</th>
         <td>{{ assignment.course }}</td>
-        <td>{{ assignment.due_date }}</td>
+        <td>{{ assignment.due_date }}
+          {% if assignment.is_overdue %}
+            <span class="badge bg-danger ms-1">Overdue</span>
+          {% endif %}
+        </td>
         <td>
           {% if assignment.priority == 'high' %}
             <span class="badge bg-danger text-capitalize">{{ assignment.priority }}</span>

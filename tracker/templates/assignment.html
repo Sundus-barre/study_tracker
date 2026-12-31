@@ -34,6 +34,8 @@
         <td>
           {% if assignment.is_completed %}
             <span class="badge bg-success">Completed</span>
+            {% elif assignment.is_overdue %}
+            <span class="badge bg-danger">Overdue</span>
           {% else %}
             <span class="badge bg-outline-secondary text-dark border">Pending</span>
           {% endif %}
